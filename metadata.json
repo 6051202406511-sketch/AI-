@@ -1,0 +1,8 @@
+{
+  "name": "MLマスター：機械学習＆線形回帰",
+  "description": "機械学習の基礎と線形回帰をマスターするためのゲーミフィケーション・クイズ。XP、レベル、実績システム搭載。",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
